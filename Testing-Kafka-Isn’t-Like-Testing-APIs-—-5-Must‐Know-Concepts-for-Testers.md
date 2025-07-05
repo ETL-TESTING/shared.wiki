@@ -54,6 +54,9 @@ A **broker** is a Kafka server. It allows producers to send messages and consume
 ---
 
 ## 3.2. What Is a Topic and Partitions?
+
+<img width="997" alt="image" src="https://github.com/user-attachments/assets/0c951893-edb9-4b34-befa-39b0c99e9cf4" />
+
 A Kafka topic is like a postbox where letters (messages) are dropped. The partitions are like having several postmen sorting and delivering those letters at the same time, so everything gets delivered faster and more smoothly. In summary: Topics are divided into a number of partitions for parallel processing.
 
 ---
