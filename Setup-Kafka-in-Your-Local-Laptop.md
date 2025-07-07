@@ -35,11 +35,11 @@ services:
 ```bash
 docker-compose up
 ```
-3) You shhouldn't get any error, if you get any error, check your Docker desktop is working fien or not. Also, [leave a comment on my Medium post here](https://medium.com/@nirmal.nayak/testing-kafka-isnt-like-testing-apis-5-must-know-concepts-for-testers-b866bc5689ed) with a short problem description.
+3) You shhouldn't get any error, if you get any error, check your Docker desktop is working fine and it's running/active. Also, [leave a comment on my Medium post here](https://medium.com/@nirmal.nayak/testing-kafka-isnt-like-testing-apis-5-must-know-concepts-for-testers-b866bc5689ed) with a short problem description.
 
 Step 2: Check Kafka is Up and Running
 ===
-To check Kafka stated successfully, use the below command:
+To check Kafka started successfully, use the below command:
 ```
 docker ps
 ```
@@ -78,6 +78,6 @@ Issues
 Note: 
 _If you run into any issues, drop a [comment on the Medium Post here](https://medium.com/@nirmal.nayak/testing-kafka-isnt-like-testing-apis-5-must-know-concepts-for-testers-b866bc5689ed). I’ll make sure to respond or cover it in my next post._
 
-Post link is here.
+Kafka Core Concepts Post link is [here](https://medium.com/@nirmal.nayak/testing-kafka-isnt-like-testing-apis-5-must-know-concepts-for-testers-b866bc5689ed).
 
 _Don't miss to [Watch the video tutorial here](https://nayaknc.kit.com/17977f21ce) if that helps._
