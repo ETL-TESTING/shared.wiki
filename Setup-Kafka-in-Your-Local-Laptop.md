@@ -1,3 +1,5 @@
+Read ["Kafka As a Postbox" article here (8 mins read)](https://medium.com/@ncnayak/testing-kafka-isnt-like-testing-apis-5-must-know-concepts-for-testers-b866bc5689ed) which can simplify your approach to "Data Stream Testing".
+
 Step 1: Bring Up Kafka In Your localhost
 ===
 
