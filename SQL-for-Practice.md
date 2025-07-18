@@ -45,4 +45,4 @@ select * from public.mfa_codes;
 
 Note, the target DB has different set of tables/entities.
 
-Go and look at a [sample Mapping Sheet](https://nayaknc.kit.com/426827b0ca) to understand how the transformation rules are applied on the source entities transformed to the target entities.
+Go and view a [sample Mapping Sheet](https://nayaknc.kit.com/426827b0ca) to understand how the transformation rules are applied on the source entities transformed to the target entities.
