@@ -1,1 +1,1 @@
-Master [ETL, Data & Kafka Testing](https://ncnayak.gumroad.com/l/testkafka)—Explore Simplified, Powerful eBooks That Save You Hours. Visit [Here](https://ncnayak.gumroad.com/l/testkafka) and take the journey to Transform Your Testing Skills!
+Master [ETL, Data & Kafka Testing](https://ncnayak.gumroad.com/l/testkafka)—Explore Simplified, Powerful eBooks That Save You Hours. Visit [Here](https://ncnayak.gumroad.com) and take the journey to Transform Your Testing Skills!
