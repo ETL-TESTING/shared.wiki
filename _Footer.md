@@ -1,1 +1,1 @@
-Master [ETL, Data & Kafka Testing](https://ncnayak.gumroad.com/l/testkafka)—Explore simplified eBooks that save you hours of firefighting and confusing jargons. Visit [Here](https://ncnayak.gumroad.com) and take the journey to Transform Your Testing Skills!
+Getting started with [ETL, Data Engineering or Data Testing](https://www.youtube.com/@etlclips/shorts) -- Explore simplified shorts and eBooks that save you hours of firefighting and confusing jargons. Visit [Here](https://ncnayak.gumroad.com) and take the journey to Transform Your Data Skills!
