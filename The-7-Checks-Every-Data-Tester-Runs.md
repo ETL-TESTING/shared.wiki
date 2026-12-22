@@ -7,7 +7,7 @@
 - [One SQL for each check](#one-sql-for-each-check)
 - [Which checks first? (risk-based)](#which-checks-first-risk-based)
 - [How to use this sheet](#how-to-use-this-sheet)
-- [Download PDF](Download-PDF)
+- [Download PDF](#download-pdf)
 <!-- TOC end -->
 
 A one-page checklist for any ETL pipeline: 7 questions, one SnapKart example and one SQL for each.
